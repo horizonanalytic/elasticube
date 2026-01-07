@@ -4,7 +4,7 @@ build-backend = "maturin"
 
 [project]
 name = "elasticube"
-version = "1.1.0"
+version = "1.1.1"
 description = "High-performance OLAP cube library with Rust backend, featuring native DataFrame support, streaming data loading, and dynamic aggregations"
 readme = "README.md"
 authors = [
@@ -35,10 +35,10 @@ dependencies = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/cachemcclure/elasticube"
-Repository = "https://github.com/cachemcclure/elasticube"
-Issues = "https://github.com/cachemcclure/elasticube/issues"
-Documentation = "https://github.com/cachemcclure/elasticube/tree/main/elasticube-py"
+Homepage = "https://github.com/horizonanalytic/elasticube"
+Repository = "https://github.com/horizonanalytic/elasticube"
+Issues = "https://github.com/horizonanalytic/elasticube/issues"
+Documentation = "https://github.com/horizonanalytic/elasticube/tree/main/elasticube-py"
 
 [project.optional-dependencies]
 dev = [

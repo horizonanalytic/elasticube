@@ -107,6 +107,28 @@ impl QueryBuilder {
         })
     }
 
+    /// Use an external shared cache instead of creating a new one
+    ///
+    /// This allows sharing a cache across multiple queries for better
+    /// cache utilization.
+    ///
+    /// # Arguments
+    /// * `cache` - A shared QueryCache wrapped in Arc
+    ///
+    /// # Example
+    /// ```rust,ignore
+    /// let shared_cache = Arc::new(QueryCache::new(100));
+    /// let results = cube.query()?
+    ///     .with_cache(shared_cache.clone())
+    ///     .select(&["region", "SUM(sales)"])
+    ///     .execute()
+    ///     .await?;
+    /// ```
+    pub fn with_cache(mut self, cache: Arc<QueryCache>) -> Self {
+        self.cache = Some(cache);
+        self
+    }
+
     /// Execute a raw SQL query
     ///
     /// # Arguments

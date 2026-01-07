@@ -169,6 +169,6 @@ if let Error::Schema(msg) = error {
 
 ## Links
 
-- [Repository](https://github.com/cachemcclure/elasticube)
+- [Repository](https://github.com/horizonanalytic/elasticube)
 - [Documentation](https://docs.rs/elasticube-core)
-- [Issue Tracker](https://github.com/cachemcclure/elasticube/issues)
+- [Issue Tracker](https://github.com/horizonanalytic/elasticube/issues)
