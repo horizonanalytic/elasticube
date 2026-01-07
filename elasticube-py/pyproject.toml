@@ -35,10 +35,10 @@ dependencies = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/cachemcclure/elasticube"
-Repository = "https://github.com/cachemcclure/elasticube"
-Issues = "https://github.com/cachemcclure/elasticube/issues"
-Documentation = "https://github.com/cachemcclure/elasticube/tree/main/elasticube-py"
+Homepage = "https://github.com/horizonanalytic/elasticube"
+Repository = "https://github.com/horizonanalytic/elasticube"
+Issues = "https://github.com/horizonanalytic/elasticube/issues"
+Documentation = "https://github.com/horizonanalytic/elasticube/tree/main/elasticube-py"
 
 [project.optional-dependencies]
 dev = [

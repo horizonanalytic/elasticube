@@ -719,4 +719,4 @@ elasticube-core = { version = "1.0.2", features = ["database", "rest-api"] }
 
 **End of User Guide**
 
-For the latest updates, see: https://github.com/cachemcclure/elasticube
+For the latest updates, see: https://github.com/horizonanalytic/elasticube
